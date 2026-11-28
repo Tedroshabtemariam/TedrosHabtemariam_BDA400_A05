@@ -28,8 +28,9 @@ The expected final test message is:
 
 `All BDA400 Assignment 5 tests passed.`
 
-## Repository link
 
-Add the genuine repository URL to the cover page after uploading these files.
-Do not submit a placeholder or claim that the repository was published before
-checking the link in a private browser window.
+## Historical demonstration
+Run `source("historical_demo.R")` from this folder. The included ohlcv.csv has 11,574 rows; ticker and original provider are unconfirmed. The script reproduces the manually executed historical demonstration.
+
+## Repository link
+https://github.com/Tedroshabtemariam/TedrosHabtemariam_BDA400_A05
